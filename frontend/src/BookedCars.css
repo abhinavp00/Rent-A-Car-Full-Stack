@@ -1,0 +1,56 @@
+.booked-container {
+  padding: 50px;
+  background: #111;
+  min-height: 100vh;
+  color: white;
+}
+
+.booked-title {
+  text-align: center;
+  color: #ffd700;
+  font-size: 34px;
+  margin-bottom: 30px;
+  text-transform: uppercase;
+}
+
+.empty-msg {
+  text-align: center;
+  margin-top: 60px;
+  font-size: 22px;
+  color: #ccc;
+}
+
+/* Reuse your existing car card style */
+.car-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 30px;
+}
+
+.car-card {
+  background: rgba(255, 255, 255, 0.08);
+  padding: 20px;
+  border-radius: 16px;
+  text-align: center;
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.car-img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.booked-btn {
+  width: 100%;
+  margin-top: 15px;
+  padding: 12px;
+  background: green;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 18px;
+  cursor: default;
+}
